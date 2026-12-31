@@ -1,0 +1,14 @@
+name: ZyroxGift
+version: '1.0.2'
+main: com.zyrox.gift.ZyroxGift
+api-version: '1.21.11'
+description: Shulker Box gifts for ZYROX SMP
+commands:
+  gift:
+    description: Manage Shulker Box gifts
+    usage: /gift <create|edit|give> <name> [player]
+    permission: zyroxgift.admin
+permissions:
+  zyroxgift.admin:
+    description: Manage and give gifts
+    default: op
